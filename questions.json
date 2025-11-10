@@ -1,0 +1,241 @@
+{
+  "heading": "Digraphs",
+  "topics": [
+    {
+      "heading": "Digraphs",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which word contains the consonant digraph 'wh'?",
+          "options": [
+            {"text": "whip", "default": "Option1", "sound": "./assests/sounds/whip.mp3"},
+            {"text": "hop", "default": "Option2", "sound": "./assests/sounds/hop.mp3"},
+            {"text": "web", "default": "Option3", "sound": "./assests/sounds/web.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 2,
+          "question": "Which of these words has the vowel digraph 'oa'?",
+          "options": [
+            {"text": "coat", "default": "Option1", "sound": "./assests/sounds/coat.mp3"},
+            {"text": "cat", "default": "Option2", "sound": "./assests/sounds/cat.mp3"},
+            {"text": "cot", "default": "Option3", "sound": "./assests/sounds/cot.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "Which word starts with the digraph 'th'?",
+          "options": [
+            {"text": "tank", "default": "Option1", "sound": "./assests/sounds/tank.mp3"},
+            {"text": "thank", "default": "Option2", "sound": "./assests/sounds/thank.mp3"},
+            {"text": "sank", "default": "Option3", "sound": "./assests/sounds/sank.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 4,
+          "question": "Identify the word with the vowel digraph 'ee'.",
+          "options": [
+            {"text": "set", "default": "Option1", "sound": "./assests/sounds/set.mp3"},
+            {"text": "said", "default": "Option2", "sound": "./assests/sounds/said.mp3"},
+            {"text": "seed", "default": "Option3", "sound": "./assests/sounds/seed.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 5,
+          "question": "Which word contains the consonant digraph 'ph'?",
+          "options": [
+            {"text": "gone", "default": "Option1", "sound": "./assests/sounds/gone.mp3"},
+            {"text": "cone", "default": "Option2", "sound": "./assests/sounds/cone.mp3"},
+            {"text": "phone", "default": "Option3", "sound": "./assests/sounds/phone.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 6,
+          "question": "Which word has the digraph 'ch' making a /ch/ sound?",
+          "options": [
+            {"text": "cheese", "default": "Option1", "sound": "./assests/sounds/cheese.mp3"},
+            {"text": "chess", "default": "Option2", "sound": "./assests/sounds/chess.mp3"},
+            {"text": "Both a and b", "sound": ""}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 7,
+          "question": "Choose the word with the vowel digraph 'ay'.",
+          "options": [
+            {"text": "delay", "default": "Option1", "sound": "./assests/sounds/delay.mp3"},
+            {"text": "deck", "default": "Option2", "sound": "./assests/sounds/deck.mp3"},
+            {"text": "duck", "default": "Option3", "sound": "./assests/sounds/duck.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "Which of the following words has the consonant digraph 'sh'?",
+          "options": [
+            {"text": "park", "default": "Option1", "sound": "./assests/sounds/park.mp3"},
+            {"text": "shark", "default": "Option2", "sound": "./assests/sounds/shark.mp3"},
+            {"text": "bark", "default": "Option3", "sound": "./assests/sounds/bark.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 9,
+          "question": "Which word includes the vowel digraph 'ai'?",
+          "options": [
+            {"text": "paint", "default": "Option1", "sound": "./assests/sounds/paint.mp3"},
+            {"text": "pant", "default": "Option2", "sound": "./assests/sounds/pant.mp3"},
+            {"text": "past", "default": "Option3", "sound": "./assests/sounds/past.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Which word uses the vowel digraph 'ie' with a long /e/ sound?",
+          "options": [
+            {"text": "chief", "default": "Option1", "sound": "./assests/sounds/chief.mp3"},
+            {"text": "chin", "default": "Option2", "sound": "./assests/sounds/chin.mp3"},
+            {"text": "chip", "default": "Option3", "sound": "./assests/sounds/chip.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "Choose the word with the vowel digraph 'oo' (long /oo/ sound).",
+          "options": [
+            {"text": "morning", "default": "Option1", "sound": "./assests/sounds/morning.mp3"},
+            {"text": "mop", "default": "Option2", "sound": "./assests/sounds/mop.mp3"},
+            {"text": "moon", "default": "Option3", "sound": "./assests/sounds/moon.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 12,
+          "question": "Which word has a consonant digraph in the middle?",
+          "options": [
+            {"text": "catcher", "sound": "./assests/sounds/catcher.mp3"},
+            {"text": "cater", "sound": "./assests/sounds/cater.mp3"},
+            {"text": "center", "sound": "./assests/sounds/center.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 13,
+          "question": "Which of these words uses the vowel digraph 'ea'?",
+          "options": [
+            {"text": "teach", "default": "Option1", "sound": "./assests/sounds/teach.mp3"},
+            {"text": "tack", "default": "Option2", "sound": "./assests/sounds/tack.mp3"},
+            {"text": "tank", "default": "Option3", "sound": "./assests/sounds/tank.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 14,
+          "question": "Identify the word with the consonant digraph 'ck'.",
+          "options": [
+            {"text": "backpack", "default": "Option1", "sound": "./assests/sounds/backpack.mp3"},
+            {"text": "banking", "default": "Option2", "sound": "./assests/sounds/banking.mp3"},
+            {"text": "baker", "default": "Option3", "sound": "./assests/sounds/baker.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 15,
+          "question": "Which word includes the vowel digraph 'oe'?",
+          "options": [
+            {"text": "top", "default": "Option1", "sound": "./assests/sounds/top.mp3"},
+            {"text": "toe", "default": "Option2", "sound": "./assests/sounds/toe.mp3"},
+            {"text": "tip", "default": "Option3", "sound": "./assests/sounds/tip.mp3"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 16,
+          "question": "Select the word with the digraph 'gh' pronounced as /f/.",
+          "options": [
+            {"text": "laugh", "default": "Option1", "sound": "./assests/sounds/laugh.mp3"},
+            {"text": "leg", "default": "Option2", "sound": "./assests/sounds/leg.mp3"},
+            {"text": "lack", "default": "Option3", "sound": "./assests/sounds/lack.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 17,
+          "question": "Which word has the vowel digraph 'ue'?",
+          "options": [
+            {"text": "blue", "default": "Option1", "sound": "./assests/sounds/blue.mp3"},
+            {"text": "blur", "default": "Option2", "sound": "./assests/sounds/blur.mp3"},
+            {"text": "blush", "default": "Option3", "sound": "./assests/sounds/blush.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 18,
+          "question": "Identify the word with a digraph at the end.",
+          "options": [
+            {"text": "dip", "sound": "./assests/sounds/dip.mp3"},
+            {"text": "dot", "sound": "./assests/sounds/dot.mp3"},
+            {"text": "dish", "sound": "./assests/sounds/dish.mp3"}
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 19,
+          "question": "Which word contains the vowel digraph 'ey' pronounced /e/?",
+          "options": [
+            {"text": "key", "default": "Option1", "sound": "./assests/sounds/key.mp3"},
+            {"text": "kite", "default": "Option2", "sound": "./assests/sounds/kite.mp3"},
+            {"text": "keep", "default": "Option3", "sound": "./assests/sounds/keep.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 20,
+          "question": "Which word has a vowel digraph that sounds like /aw/?",
+          "options": [
+            {"text": "saw", "default": "Option1", "sound": "./assests/sounds/saw.mp3"},
+            {"text": "sad", "default": "Option2", "sound": "./assests/sounds/sad.mp3"},
+            {"text": "sap", "default": "Option3", "sound": "./assests/sounds/sap.mp3"}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 21,
+          "question": "What does the word pirouette mean? ",
+          "options": [
+            {"text": " A type of jump in dancing"},
+            {"text": "A graceful spin or turn on one foot "},
+            {"text": "A slow walk across the stage"}
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 22,
+          "question": "Which sentence correctly uses the word slumber? ",
+          "options": [
+            {"text": "The cat fell into a deep slumber by the fireplace. "},
+            {"text": " The cat slumbered quickly to chase a mouse. "},
+            {"text": "The cat slumbered to the market to buy food."}
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 23,
+          "question": "What does the idiom four-leaf clover mean? ",
+          "options": [
+            {"text": "Something that brings good luck "},
+            {"text": "Something that causes bad luck "},
+            {"text": "Something that makes you tired"}
+          ],
+          "answer": 0
+        }
+      ]
+      
+    }
+  ]
+}
